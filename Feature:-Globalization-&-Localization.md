@@ -1,5 +1,3 @@
-# Globalization & Localization
-
 ## Helpful links
 
 - [Microsoft's official Localization guide](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjoqYjllOnrAhXtt1kKHdJtApIQFjAAegQIBBAB&url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Faspnet%2Fcore%2Ffundamentals%2Flocalization&usg=AOvVaw2a0knru5UdkHRKjC08KQtF)
