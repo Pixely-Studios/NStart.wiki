@@ -1,5 +1,3 @@
-# Grunt and NPM integration
-
 ### Why do we use them?
 
 We use NPM for getting and updating our front-end dependencies. NPM as a package manager is very robust and reliable, but NPM packages cannot (so far as I know) be referenced directly by Razor Pages; and that's where Grunt comes in the picture.
