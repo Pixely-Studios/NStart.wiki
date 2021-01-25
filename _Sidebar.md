@@ -1,6 +1,7 @@
 * [Home](https://github.com/Pixely-Studios/NStart/wiki)
 * [Deployment](https://github.com/Pixely-Studios/NStart/wiki/Deployment)
     * [Debian & Ubuntu](https://github.com/Pixely-Studios/NStart/wiki/Deployment:-Debian-and-Ubuntu)
+    * [Heroku](https://github.com/Pixely-Studios/NStart/wiki/Heroku)
     * [Windows](https://github.com/Pixely-Studios/NStart/wiki/Deployment:-Windows)
 * [Features](https://github.com/Pixely-Studios/NStart/wiki/Features)
     * [Globalization](https://github.com/Pixely-Studios/NStart/wiki/Feature:-Globalization-&-Localization)
